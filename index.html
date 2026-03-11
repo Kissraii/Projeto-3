@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pr-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg sticky-top sticky-top p-4" class="cabecalho">
+        <div class="container">
+            <h1 class="navbar-white text-white m-0 section-title">Pride&Coffe</h1>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="collapse navbar-collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item fw-bold">
+                        <a href="#sobre-a-cafeteria" class="nav-link ">
+                            <i class="bi bi-house-door me-1"></i>
+                            Sobre a Cafeteria
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#eventos" class="nav-link">
+                            <i class="bi bi-calendar-check me-1"></i>
+                            Eventos
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#cardapio" class="nav-link">
+                            <i class="bi bi-card-text me-1"></i>
+                            Cardápio
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#contato" class="nav-link">
+                            <i class="bi bi-chat-left-text me-1"></i>
+                            Fale Conosco
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="carousel-section">
+        <div id="carousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="3000">
+                    <img src="/imagens/loja.jpg" class="d-block w-100" alt="Logo da cafeteria">
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="/imagens/loja2.jpg" class="d-block w-100" alt="Frente da loja">
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="/imagens/imagem.jpg" class="d-block w-100" alt="Interior da loja">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+    <section id="sobre-a-cafeteria" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="/imagens/frente.jpg" alt="d-block w-100 rounded" class="sobre-a-cafeteria-img">
+                    </div>
+                    <div class="col-md-7">
+                        <h2 class="section-title">Sobre <span class="text-colored">a Cafeteria</span></h2>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget ultricies tincidunt, nunc nisl aliquam nisl, eget ultricies nisl nunc eget nisl.
+                        </p>
+                        <h3 class="section-title">Sobre <span class="text-colored">Nós</span></h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic similique magnam error temporibus. Ipsam maiores nam praesentium ex consequatur soluta provident quidem quibusdam, dignissimos recusandae. Ipsa magnam minus placeat est?
+                        </p>
+                        <ul>
+                            <li>Missão</li>
+                            <li>Visão</li>
+                            <li>Valores</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="eventos" class="pt-5 pb-5 bg-light"> 
+    <div class="container">
+        <div class="row">
+            <h2 class="section-title text-center">Nossos <span class="text-colored">Eventos</span></h2>
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-4 mb-4 mb-md-0">
+                <img src="imagens/aniversario.jpg" alt="Festa de aniversário na cafeteria" class="d-block w-100 rounded mb-2">
+                <h3 class="section-title text-colored fs-4">
+                    <i class="bi bi-calendar-check"></i>
+                    Aniversário
+                </h3>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur vero amet vitae quaerat, unde nisi repellat quos maiores distinctio soluta.
+                </p>
+            </div>
+            <div class="col-md-4 mb-4 mb-md-0">
+                <img src="imagens/fera-do-livro.jpg" alt="Feira do livro na cafeteria" class="d-block w-100 rounded mb-2">
+                <h3 class="section-title text-colored fs-4">
+                    <i class="bi bi-book"></i>
+                    Feira do Livro
+                </h3>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur vero amet vitae quaerat, unde nisi repellat quos maiores distinctio soluta.
+                </p>
+            </div>
+            <div class="col-md-4">
+                <img src="imagens/escritotio.jpg" alt="Pessoas trabalhando na cafeteria" class="d-block w-100 rounded mb-2">
+                <h3 class="section-title text-colored fs-4">
+                    <i class="bi bi-people"></i>
+                    Espaço de Trabalho
+                </h3>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur vero amet vitae quaerat, unde nisi repellat quos maiores distinctio soluta.
+                </p>
+            </div>
+        </div>
+    </div>
+    </section>
+    <section id="cardapio" class="pt-5 pb-5">
+    <div class="container">
+        <div class="row">
+            <h2 class="section-title text-center mb-4">Nosso <span class="text-colored">Cardápio</span></h2>
+        </div>
+        <div class="row">
+            <!-- Card 1: Café -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="imagens/cafe.jpg" alt="Café" class="card-img-top">
+                    <div class="card-body">
+                        <h3 class="card-title text-colored">Café</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Bolo -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="imagens/bolo.jpg" alt="Bolo" class="card-img-top">
+                    <div class="card-body">
+                        <h3 class="card-title text-colored">Bolo</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Café Gelado -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="imagens/cafegejado.jpg" alt="Café Gelado" class="card-img-top">
+                    <div class="card-body">
+                        <h3 class="card-title text-colored">Café Gelado</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Bolo (Conor) -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="imagens/conor.jpg" alt="Bolo" class="card-img-top">
+                    <div class="card-body">
+                        <h3 class="card-title text-colored">Croissant</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5: Cappuccino -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="imagens/cappuccino.jpg" alt="Cappuccino" class="card-img-top">
+                    <div class="card-body">
+                        <h3 class="card-title text-colored">Cappuccino</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contato" class="pt-5 pb-5">
+    <div class="container">
+        <div class="row">
+            <h2 class="section-title text-center mb-5">Fale <span class="text-colored">Conosco</span></h2>
+        </div>
+        <div class="row">
+            <div class="col-md-7 mb-5 mb-md-0">
+                <form>
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Seu nome:</label>
+                        <input type="text" id="nome" name="nome" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Seu e-mail:</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="telefone" class="form-label">Seu telefone (opcional):</label>
+                        <input type="tel" id="telefone" name="telefone" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label">Sua mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" class="form-control" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-marrom w-100 fw-bold">Enviar</button>
+                </form>
+            </div>
+
+            <div class="col-md-5">
+                <div class="ps-md-4">
+                    <h3 class="section-title text-colored">
+                        <i class="bi bi-instagram"></i>
+                        Siga-nos no Instagram
+                    </h3>
+                    <p>Acompanhe nossas novidades, eventos especiais e fotos de dar água na boca!</p>
+                    <a href="#" class="btn btn-outline-secondary mb-4">
+                        <i class="bi bi-instagram"></i> @Pride&Coffe
+                    </a>
+
+                    <h3 class="section-title mt-4 text-colored">
+                        <i class="bi bi-cursor-fill"></i>
+                        Endereço
+                    </h3>
+                    <p>Rua do Arco-íris, 123, Bairro da Diversidade  Cidade Feliz - CF</p>
+
+                    <h3 class="section-title mt-4 text-colored">
+                        <i class="bi bi-clock-fill"></i>
+                        Horário de Funcionamento
+                    </h3>
+                    <p>Segunda a Sábado, das 8h às 20h</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="text-center p-4" style="background-color: rgb(90, 87, 77); color: white;">
+    <p class="m-0">© 2026 Pride&Coffe - Todos os direitos reservados</p>
+</footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js   "></script>
+</body>
+</html>

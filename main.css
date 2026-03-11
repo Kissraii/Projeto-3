@@ -1,0 +1,73 @@
+body{
+    font-family:"roboto",sans-serif;
+}
+.navbar{
+    background-color: #4b3621;
+}
+
+.navbar-nav {
+    font-size: 6px; 
+    font-weight: bold; 
+}
+
+.nav .nav-link.active{
+    background-color: #fff;
+    color:  rgb(90, 87, 77);
+}
+.nav .nav-link,
+.nav-brand,
+.nav-brand:hover{
+    color: #fff;
+}
+
+.navbar-toggler{
+    background-color: #fff;
+}
+.carousel-item img {
+    height: 700px;
+    object-fit: cover; 
+    object-position: center;
+}
+.navbar-nav {
+    font-size: 6px; 
+    font-weight: bold; 
+}
+
+.section-title{
+    font-family: "playfair display",cursive;
+
+}
+
+.sobre-a-cafeteria-img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+#sobre-a-cafeteria{
+    background-color: #cfb8a2;
+}
+
+.text-colored{
+    color:  #452403;
+}
+.section-eventos img{
+    width: 90%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.btn-marrom {
+    background-color:  #4b3621;
+    color: #ffffff;
+    border-color:  #4b3621;
+}
+
+.btn-marrom:hover, .btn-marrom:active {
+    background-color: #4b3621;
+    color: #ffffff;
+    border-color:  #4b3621;
+}
+#sobre-a-cafeteria,#evento,#cardapio,#contato{
+    background-color:#aa9d90;
+}
